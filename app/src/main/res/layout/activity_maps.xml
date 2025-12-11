@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Maps"
+    android:background="@color/white"
+    >
+
+    <TextView
+        android:id="@+id/backText"
+        android:layout_width="78dp"
+        android:layout_height="35dp"
+        android:layout_marginTop="40dp"
+        android:text="Назад"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.048"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="213dp"
+        android:layout_height="124dp"
+        android:contentDescription="Логотип"
+        android:src="@drawable/mainpicture"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.yandex.mapkit.mapview.MapView
+        android:id="@+id/mapview"
+        android:layout_width="415dp"
+        android:layout_height="523dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.596">
+
+        <TextView
+            android:id="@+id/nearmed"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:gravity="center"
+            android:text="Ближайшие медицинские учреждения"
+            android:textColor="#672d90"
+            android:textSize="20sp" />
+    </com.yandex.mapkit.mapview.MapView>
+
+    <Button
+        android:id="@+id/make_an_appointment"
+        android:layout_width="184dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center"
+        android:text="Записаться к врачу через Госуслуги"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mapview" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

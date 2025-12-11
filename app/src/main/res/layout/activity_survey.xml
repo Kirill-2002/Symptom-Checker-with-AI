@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Survey"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="236dp"
+        android:layout_height="177dp"
+        android:layout_marginTop="4dp"
+        android:contentDescription="Логотип"
+        android:src="@drawable/mainpicture"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Опции выбора пола -->
+
+    <TextView
+        android:id="@+id/labelGender"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Выберите пол:"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.076"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logoImageView" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupGender"
+        android:layout_width="369dp"
+        android:layout_height="54dp"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/labelGender">
+
+        <RadioButton
+            android:id="@+id/radioFemale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Женский"
+            android:textColor="#672d90"
+            android:textSize="20sp"/>
+
+        <RadioButton
+            android:id="@+id/radioMale"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#672d90"
+            android:textSize="20sp"
+            android:text="Мужской" />
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/ageEditText"
+        android:layout_width="369dp"
+        android:layout_height="54dp"
+        android:hint="Возраст"
+        android:textColorHint="#672d90"
+        android:inputType="number"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/radioGroupGender" />
+
+    <EditText
+        android:id="@+id/heightEditText"
+        android:layout_width="369dp"
+        android:layout_height="54dp"
+        android:hint="Рост"
+        android:inputType="number"
+        android:textColor="#672d90"
+        android:textColorHint="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ageEditText" />
+
+    <EditText
+        android:id="@+id/weightEditText"
+        android:layout_width="369dp"
+        android:layout_height="54dp"
+        android:hint="Вес"
+        android:inputType="number"
+        android:textColor="#672d90"
+        android:textColorHint="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/heightEditText" />
+
+
+    <TextView
+        android:id="@+id/habits"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Вредные привычки"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.093"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/weightEditText" />
+
+
+    <RadioButton
+        android:id="@+id/rb_no"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="12dp"
+        android:text="Нет"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/habits" />
+
+    <RadioButton
+        android:id="@+id/rb_alcohol"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="12dp"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:text="Алкоголь"
+        app:layout_constraintStart_toEndOf="@+id/rb_no"
+        app:layout_constraintTop_toBottomOf="@+id/habits" />
+
+    <RadioButton
+        android:id="@+id/rb_nicotine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:text="Никотин"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.057"
+        app:layout_constraintStart_toEndOf="@+id/rb_alcohol"
+        app:layout_constraintTop_toBottomOf="@+id/habits" />
+
+    <TextView
+        android:id="@+id/lifestyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="Ежедневная активность"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.117"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/weightEditText" />
+
+    <RadioButton
+        android:id="@+id/low"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:text="Низкая"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lifestyle" />
+
+    <RadioButton
+        android:id="@+id/medium"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Средняя"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@+id/low"
+        app:layout_constraintTop_toBottomOf="@+id/lifestyle" />
+
+    <RadioButton
+        android:id="@+id/high"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Высокая"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/medium"
+        app:layout_constraintTop_toBottomOf="@+id/lifestyle" />
+
+    <Button
+        android:id="@+id/nextButton"
+        android:layout_width="134dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="28dp"
+        android:text="Далее"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/medium" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Disclaymer"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="281dp"
+        android:layout_height="271dp"
+        android:layout_marginTop="4dp"
+        android:contentDescription="Логотип"
+        android:src="@drawable/mainpicture"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/disclaymer"
+        android:layout_width="355dp"
+        android:layout_height="183dp"
+        android:layout_margin="16dp"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="Данное приложение предназначено только для информационных целей и не заменяет профессиональную медицинскую консультацию. Перед началом любых изменений в образе жизни или лечении обязательно проконсультируйтесь с врачом. "
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logoImageView" />
+
+    <TextView
+        android:id="@+id/chechtext"
+        android:layout_width="360dp"
+        android:layout_height="67dp"
+        android:layout_marginTop="56dp"
+        android:text="Для начала необходимо пройти небольшой опрос"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@+id/disclaymer" />
+
+    <Button
+        android:id="@+id/nextButton"
+        android:layout_width="134dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"
+        android:text="Начать"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/chechtext" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,70 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+<TextView
+    android:id="@+id/title"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Выберите симптомы"
+    android:textColor="#672d90"
+    android:textSize="20sp"
+    android:layout_marginBottom="8dp"  />
+
+    <!-- Список симптомов -->
+<CheckBox
+android:id="@+id/checkbox_numbness"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Онемение, покалывание, слабость в кисти и пальцах"
+android:textColor="#672d90"
+android:textSize="20sp"
+android:layout_marginBottom="8dp" />
+
+<CheckBox
+android:id="@+id/checkbox_edema"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Отек, покраснение и боль части руки"
+android:textColor="#672d90"
+android:textSize="20sp"
+android:layout_marginBottom="8dp" />
+
+<CheckBox
+android:id="@+id/checkbox_stiffness"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Боль и скованность в суставах"
+android:textColor="#672d90"
+android:textSize="20sp"
+android:layout_marginBottom="8dp" />
+<CheckBox
+android:id="@+id/checkbox_hematoma"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Гематома, синяк после механического повреждения"
+android:textColor="#672d90"
+android:textSize="20sp"
+android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_deformation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Уплотнение и деформация тканей на ладони и пальцах"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+
+<Button
+android:id="@+id/addbasesymptoms"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginTop="32dp"
+android:text="Добавить"/>
+
+
+    <!-- Добавьте другие симптомы по необходимости -->
+
+    </LinearLayout>

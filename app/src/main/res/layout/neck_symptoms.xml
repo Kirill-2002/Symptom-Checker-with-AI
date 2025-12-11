@@ -1,0 +1,78 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выберите симптомы"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"  />
+
+    <!-- Список симптомов -->
+    <CheckBox
+        android:id="@+id/checkbox_flexibility"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Скованность и потеря гибкости"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_neckpain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Боль и дискомфорт"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_neckswelling"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Отек в шейной области"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_necktension"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Напряжение и болезненность мышц шеи"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_sharppain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Острая боль в шее, которая может отдаваться в плечо, руку"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+    <CheckBox
+        android:id="@+id/checkbox_necknumbness"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Онемение или покалывание в руках и пальцах"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/addbasesymptoms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Добавить"/>
+
+
+    <!-- Добавьте другие симптомы по необходимости -->
+
+</LinearLayout>

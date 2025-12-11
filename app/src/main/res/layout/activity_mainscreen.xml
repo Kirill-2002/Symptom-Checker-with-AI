@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Mainscreen"
+    android:background="@color/white"
+    >
+    <ImageView
+        android:id="@+id/logoImageView"
+        android:layout_width="281dp"
+        android:layout_height="271dp"
+        android:layout_marginTop="4dp"
+        android:contentDescription="Логотип"
+        android:src="@drawable/mainpicture"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/reccomends"
+        android:layout_width="184dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:text="Анализ показателей"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logoImageView" />
+
+    <Button
+        android:id="@+id/symptoms"
+        android:layout_width="184dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"
+        android:text="Симптомы"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.502"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/reccomends" />
+
+    <Button
+        android:id="@+id/symptomsanalys"
+        android:layout_width="184dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"
+        android:text="Анализ симптомов"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.502"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/symptoms" />
+
+    <Button
+        android:id="@+id/make_an_appointment"
+        android:layout_width="184dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="8dp"
+        android:text="Записаться к врачу через Госуслуги"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/symptomsanalys" />
+
+    <TextView
+        android:id="@+id/logout"
+        android:layout_width="84dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="668dp"
+        android:gravity="center"
+        android:text="Выйти"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/gosuslugi"
+        android:layout_width="55dp"
+        android:layout_height="65dp"
+        android:layout_marginTop="584dp"
+        android:contentDescription="Логотип"
+        android:src="@drawable/gosuslugi"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

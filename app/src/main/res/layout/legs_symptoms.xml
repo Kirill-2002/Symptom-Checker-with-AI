@@ -1,0 +1,86 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выберите симптомы"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"  />
+
+    <!-- Список симптомов -->
+    <CheckBox
+        android:id="@+id/checkbox_tortuosityofveins"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Расширение и извитость вен"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_legspain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Боль в ногах при ходьбе"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_coldfeet"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Холодные ноги"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_paininthebuttocks"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Боль в ягодицах и бедрах"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_jointpain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Боль, отек, покраснение, скованность в суставах"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+    <CheckBox
+        android:id="@+id/checkbox_legsnumbness"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Боль, покалывание, онемение или слабость в ногах"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+    <CheckBox
+        android:id="@+id/checkbox_kneecrunch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Скованность и хруст в коленном суставе"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/addbasesymptoms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Добавить"/>
+
+
+    <!-- Добавьте другие симптомы по необходимости -->
+
+</LinearLayout>

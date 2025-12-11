@@ -1,0 +1,78 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выберите симптомы"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"  />
+
+    <!-- Список симптомов -->
+    <CheckBox
+        android:id="@+id/checkbox_spinepain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Боль в грудном или поясничном отделе позвоночника"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_bloating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Чувство тяжести, вздутия живота, тошнота"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_fatigue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Повышенная утомляемость, слабость"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_skinrashes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Кожные высыпания, сыпь, зуд"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_dyspnea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Одышка, кашель, хрипы"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+    <CheckBox
+        android:id="@+id/checkbox_diarrhea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Диарея, рвота"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/addbasesymptoms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Добавить"/>
+
+
+    <!-- Добавьте другие симптомы по необходимости -->
+
+</LinearLayout>

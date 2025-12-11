@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "233695572751",
+    "project_id": "symp-aca93",
+    "storage_bucket": "symp-aca93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233695572751:android:9b839ce952ceac9e4f447a",
+        "android_client_info": {
+          "package_name": "com.example.symp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZzvGRM_IskQT9GzX-vdlb0g_1E6A3a10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

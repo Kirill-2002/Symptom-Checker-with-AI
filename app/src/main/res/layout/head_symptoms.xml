@@ -1,0 +1,78 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выберите симптомы"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"  />
+
+    <!-- Список симптомов -->
+    <CheckBox
+        android:id="@+id/checkbox_memoryloss"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Потеря памяти и внимания"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_dizziness"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Головокружение или обмороки"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox_throbbingpain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Пульсирующая боль"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_naggingpain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ноющая боль"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp" />
+    <CheckBox
+        android:id="@+id/checkbox_facialdistortion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Нарушение речи, искривление лица"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+    <CheckBox
+        android:id="@+id/checkbox_visualfunctions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменения зрительных функций, потерю слуха, нарушение координации и равновесия"
+        android:textColor="#672d90"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/addbasesymptoms"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Добавить"/>
+
+
+    <!-- Добавьте другие симптомы по необходимости -->
+
+</LinearLayout>
